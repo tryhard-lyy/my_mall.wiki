@@ -24,3 +24,20 @@ orderNo
     `"status": 1,`
     `"msg": "支付宝生成订单失败"`
 `}`
+
+### 2.支付宝回调
+
+参考支付宝回调文档： https://support.open.alipay.com/docs/doc.htm?spm=a219a.7629140.0.0.mFogPC&treeId=193&articleId=103296&docType=1
+
+/order/alipay_callback.do
+
+**request**
+
+HttpServletRequest
+**response**
+`success`
+
+`success`
+`fail`
+
+`failed`
