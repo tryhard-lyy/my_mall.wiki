@@ -41,3 +41,29 @@ HttpServletRequest
 `fail`
 
 `failed`
+
+### 3.查询订单支付状态
+
+/order/query_order_pay_status.do
+
+http://localhost:8080/order/query_order_pay_status.do?orderNo=1485158676346
+
+**request**
+
+orderNo
+**response**
+
+`success`
+
+`{`
+    `"status": 0,`
+    `"data": true`
+`}`
+
+
+`fail`
+
+`{`
+    `"status": 1,`
+    `"msg": "该用户并没有该订单,查询无效"`
+`}`
