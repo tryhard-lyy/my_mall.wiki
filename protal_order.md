@@ -2,7 +2,7 @@
 
 /order/pay.do
 
-http://localhost:8080/order/pay.do?orderNo=1485158676346
+http://localhost:8088/mmall/order/pay.do?orderNo=1485158676346
 
 **request**
 
@@ -72,7 +72,7 @@ orderNo
 
 /order/create.do
 
-引用已存在的收货地址id http://localhost:8080/order/create.do?shippingId=5
+引用已存在的收货地址id http://localhost:8088/mmall/order/create.do?shippingId=5
 
 **request**
 
