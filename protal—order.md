@@ -179,3 +179,76 @@ success
         "productTotalPrice": 79990
     }
 }
+
+### 7.订单详情detail
+
+http://localhost:8080/order/detail.do?orderNo=1480515829406
+
+/order/detail.do
+
+**request**
+
+orderNo
+**response**
+
+`success`
+
+`{`
+  `"status": 0,`
+  `"data": {`
+    `"orderNo": 1480515829406,`
+    `"payment": 30000.00,`
+    `"paymentType": 1,`
+    `"paymentTypeDesc": "在线支付",`
+    `"postage": 0,`
+    `"status": 10,`
+    `"statusDesc": "未支付",`
+    `"paymentTime": "",`
+    `"sendTime": "",`
+    `"endTime": "",`
+    `"closeTime": "",`
+    `"createTime": "2016-11-30 22:23:49",`
+    `"orderItemVoList": [`
+      `{`
+        `"orderNo": 1480515829406,`
+        `"productId": 1,`
+        `"productName": "iphone7",`
+        `"productImage": "mainimage.jpg",`
+        `"currentUnitPrice": 10000.00,`
+        `"quantity": 1,`
+        `"totalPrice": 10000.00,`
+        `"createTime": "2016-11-30 22:23:49"`
+      `},`
+      `{`
+        `"orderNo": 1480515829406,`
+        `"productId": 2,`
+        `"productName": "oppo R8",`
+        `"productImage": "mainimage.jpg",`
+        `"currentUnitPrice": 20000.00,`
+        `"quantity": 1,`
+        `"totalPrice": 20000.00,`
+        `"createTime": "2016-11-30 22:23:49"`
+      `}`
+    `],`
+    `"imageHost": "http://img.happymmall.com/",`
+    `"shippingId": 3,`
+    `"receiverName": "geely",`
+    `"shippingVo": {`
+      `"receiverName": "geely",`
+      `"receiverPhone": "0100",`
+      `"receiverMobile": "186",`
+      `"receiverProvince": "北京",`
+      `"receiverCity": "北京",`
+      `"receiverDistrict": "昌平区",`
+      `"receiverAddress": "矩阵小区",`
+      `"receiverZip": "100000"`
+    `}`
+  `}`
+`}`
+
+`fail`
+
+`{`
+  `"status": 1,`
+  `"msg": "没有找到订单"`
+`}`
