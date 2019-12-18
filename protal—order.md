@@ -116,3 +116,66 @@ shippingId
     `"status": 1,`
     `"msg": "创建订单失败"`
 `}`
+
+### 5.取消订单
+
+http://localhost:8080/order/cancel.do?orderNo=1480515829406
+
+/order/cancel.do
+
+**request**
+
+orderNo
+**response**
+
+`success`
+
+`{`
+  `"status": 0`
+`}`
+
+`fail`
+
+`{`
+  `"status": 1,`
+  `"msg": "该用户没有此订单"`
+`}`
+
+`或`
+`{`
+  `"status": 1,`
+  `"msg": "此订单已付款，无法被取消"`
+`}`
+
+### 6.获取订单的商品信息
+
+/order/get_order_cart_product.do
+
+http://localhost:8088/mmall/order/get_order_cart_product.do
+
+**request**
+
+无
+**response**
+
+success
+
+{
+    "status": 0,
+    "data": {
+        "orderItemVoList": [
+            {
+                "orderNo": null,
+                "productId": 1,
+                "productName": "iphone7",
+                "productImage": "mmall/aa.jpg",
+                "currentUnitPrice": 7999,
+                "quantity": 10,
+                "totalPrice": 79990,
+                "createTime": ""
+            }
+        ],
+        "imageHost": "http://img.happymmall.com/",
+        "productTotalPrice": 79990
+    }
+}
